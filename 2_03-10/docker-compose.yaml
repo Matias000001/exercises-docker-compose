@@ -1,6 +1,6 @@
 services:
   frontend:
-    image: matias000001/example-frontend
+    image: matias000001/example-frontend:exercise-2.9
     ports:
       - "5001:5001"
 
@@ -11,6 +11,7 @@ services:
     environment:
       REDIS_HOST: redis
       POSTGRES_HOST: db
+      REQUEST_ORIGIN: http://localhost:8000
     depends_on:
       - redis
     restart: unless-stopped
