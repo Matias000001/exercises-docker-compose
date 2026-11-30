@@ -1,13 +1,9 @@
 services:
   frontend:
     image: matias000001/example-frontend:exercise-2.9
-    ports:
-      - "5001:5001"
 
   backend:
     image: matias000001/example-backend
-    ports:
-      - "8080:8080"
     environment:
       REDIS_HOST: redis
       POSTGRES_HOST: db
